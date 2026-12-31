@@ -1,0 +1,84 @@
+      <section class="screen chat-screen" id="screen1D">
+        <div class="fb-ios-bar">
+          <span class="fb-ios-time">14:24</span>
+          <div class="dynamic-island" aria-hidden="true"></div>
+          <div class="fb-ios-right">
+            <svg width="16" height="11" viewBox="0 0 17 12" fill="#050505">
+              <rect x="0" y="7.5" width="3" height="4.5" rx="1"/>
+              <rect x="4.5" y="5.5" width="3" height="6.5" rx="1"/>
+              <rect x="9" y="3" width="3" height="9" rx="1"/>
+              <rect x="13.5" y="0.5" width="3" height="11.5" rx="1"/>
+            </svg>
+            <svg width="15" height="11" viewBox="0 0 24 18" fill="none" stroke="#050505" stroke-width="2.4" stroke-linecap="round">
+              <path d="M2 6a16 16 0 0 1 20 0"/><path d="M6 10.5a10 10 0 0 1 12 0"/><circle cx="12" cy="15" r="1.6" fill="#050505"/>
+            </svg>
+            <svg width="25" height="12" viewBox="0 0 27 13">
+              <rect x="0.8" y="1" width="22" height="11" rx="3.2" fill="none" stroke="rgba(5,5,5,0.45)" stroke-width="1.2"/>
+              <rect x="2.6" y="2.8" width="16.4" height="7.4" rx="1.6" fill="#050505"/>
+              <path d="M24.2 4.4 C25.3 4.8, 25.3 8.2, 24.2 8.6 Z" fill="rgba(5,5,5,0.45)"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="chat-header">
+          <button class="dating-back-btn" id="btnChatBack" aria-label="Quay lại Hẹn hò">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="chat-ava" id="chatHisInit">
+            <img id="chatHisImg" src="./assets/tung-avatar.jpg" alt="Thanh Tùng" loading="lazy" decoding="async" />
+          </div>
+          <div class="chat-header-info">
+            <div class="chat-name" id="chatHisName">Thanh Tùng</div>
+          </div>
+          <div class="chat-header-actions" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#7c3aed"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>
+          </div>
+        </div>
+
+        <div class="chat-log" id="chatLog">
+          <div class="chat-intro">
+            <div class="chat-intro-ava">
+              <img id="chatIntroImg" src="./assets/tung-avatar.jpg" alt="Thanh Tùng" loading="lazy" decoding="async" />
+            </div>
+            <div class="chat-intro-name" id="chatIntroName">Thanh Tùng</div>
+            <div class="chat-intro-sub">Các bạn đã tương hợp trên Facebook Hẹn hò · 07/02/2026</div>
+            <div class="chat-disclaimer">đoạn này anh hơi quên nguyên văn nên kể lại theo trí nhớ xíu nha</div>
+          </div>
+        </div>
+
+        <div class="chat-bottom">
+          <!-- Khung gửi trang cá nhân Instagram của Thảo (mở khi bấm + ở tin cuối) -->
+          <div class="ig-share-sheet hidden" id="igShareSheet">
+            <div class="ig-share-head">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#e1306c" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span>Chia sẻ trang cá nhân Instagram</span>
+            </div>
+            <div class="ig-share-preview">
+              <div class="ig-share-ava"><img src="./assets/thao-avatar.jpg" alt="ntha_or" loading="lazy" decoding="async" /></div>
+              <div class="ig-share-meta">
+                <div class="ig-share-user">ntha_or</div>
+                <div class="ig-share-sub">Thao Nguyen · 7 bài viết · 105 người theo dõi</div>
+              </div>
+            </div>
+            <button class="ig-share-send-btn" id="btnSendIgCard">Gửi trang cá nhân</button>
+          </div>
+
+          <button class="ig-jump-btn hidden" id="btnToInstagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>Qua Instagram</span>
+          </button>
+          <div class="chat-composer" id="chatComposer">
+            <button class="chat-plus-btn" id="btnChatPlus" aria-label="Thêm đính kèm" disabled>
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+            </button>
+            <div class="chat-composer-pill" id="chatDraftBox">
+              <span class="chat-draft-text" id="chatDraftText">Nhắn tin...</span><span class="chat-caret hidden" id="chatCaret"></span>
+            </div>
+            <button class="chat-send-btn" id="btnChatSend" aria-label="Gửi tin nhắn" disabled>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+            </button>
+          </div>
+          <div class="fb-home-indicator" aria-hidden="true"></div>
+        </div>
+      </section>

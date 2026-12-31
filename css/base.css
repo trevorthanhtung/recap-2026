@@ -1,0 +1,410 @@
+:root {
+  --bg-outer: #05060d;
+  --glass-bg: rgba(18, 22, 42, 0.62);
+  --glass-strong: rgba(22, 26, 52, 0.84);
+  --glass-border: rgba(255, 255, 255, 0.16);
+  --glass-highlight: rgba(255, 255, 255, 0.08);
+  --text: #f8f9ff;
+  --text-soft: rgba(236, 240, 255, 0.84);
+  --text-muted: rgba(200, 210, 240, 0.58);
+  --rose: #ff6b9d;
+  --rose-soft: #ffa3c2;
+  --amber: #ffbe6b;
+  --violet: #9d7bff;
+  --mint: #5ce6b8;
+  --fb-bg: #c9ccd1;
+  --fb-card: #ffffff;
+  --fb-border: #e4e6eb;
+  --fb-blue: #0866ff;
+  --fb-text: #050505;
+  --fb-sub: #65676b;
+  --font-ios: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", sans-serif;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: var(--bg-outer);
+  color: var(--text);
+  font-family: var(--font-body);
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Desktop Outer Backdrop */
+.outer-stage {
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 22% 18%, rgba(157, 123, 255, 0.14), transparent 50%),
+    radial-gradient(circle at 78% 82%, rgba(255, 107, 157, 0.13), transparent 50%),
+    #05060d;
+}
+
+/* iPhone 12 Pro Shell (390x844 on desktop) */
+.phone-shell {
+  position: relative;
+  width: 390px;
+  height: min(844px, 94dvh);
+  border-radius: 42px;
+  overflow: hidden;
+  background: #080a18;
+  box-shadow:
+    0 32px 90px rgba(0, 0, 0, 0.88),
+    0 0 0 1px rgba(255, 255, 255, 0.14),
+    0 0 60px rgba(157, 123, 255, 0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Full-bleed on iPhone / Mobile */
+@media (max-width: 480px) {
+  .outer-stage { background: #080a18; }
+  .phone-shell {
+    width: 100vw;
+    height: 100dvh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+/* Floating Hearts Overlay Canvas */
+#bgCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 50;
+  pointer-events: none;
+}
+
+/* Global Top HUD (Shown from Phase 2+) */
+.hud-top {
+  position: relative;
+  z-index: 30;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) 16px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.hud-top.hidden-hud {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-12px);
+}
+
+.progress-bar {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+}
+
+.prog-seg {
+  height: 3.5px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  cursor: pointer;
+  padding: 6px 0;
+  margin: -6px 0;
+  background-clip: content-box;
+}
+
+.prog-seg-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--rose-soft), var(--amber));
+  transition: width 0.35s var(--ease-out);
+}
+
+.prog-seg.done .prog-seg-fill { width: 100%; opacity: 0.72; }
+.prog-seg.active .prog-seg-fill { width: 100%; box-shadow: 0 0 10px rgba(255, 190, 107, 0.7); }
+
+.hud-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hud-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hud-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--rose);
+  box-shadow: 0 0 10px var(--rose);
+}
+
+.hud-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.icon-btn:active { transform: scale(0.92); }
+.icon-btn svg {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Toast Notification */
+.toast {
+  position: absolute;
+  top: calc(68px + env(safe-area-inset-top, 0px));
+  left: 50%;
+  transform: translateX(-50%) translateY(-10px);
+  z-index: 80;
+  background: rgba(20, 24, 46, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 9px 15px;
+  border-radius: 16px;
+  max-width: 90%;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s var(--ease-out);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Phase Screens */
+.screen {
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(14px) scale(0.985);
+  transition: opacity 0.42s var(--ease-out), transform 0.42s var(--ease-out), visibility 0.42s;
+  pointer-events: none;
+}
+
+.screen.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.screen:not(.active),
+.screen:not(.active) * {
+  animation-play-state: paused !important;
+}
+
+/* Screens with Romantic HUD padding (Phase 2..6) */
+.screen.romantic-pad {
+  padding: calc(74px + env(safe-area-inset-top, 0px)) 18px calc(18px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Shared Romantic Components */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.38), inset 0 1px 0 var(--glass-highlight);
+}
+
+.phase-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 5px;
+}
+
+.phase-title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.phase-desc {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.btn-primary {
+  width: 100%;
+  border: none;
+  border-radius: 16px;
+  padding: 14px 18px;
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #140c1e;
+  background: linear-gradient(135deg, #ffd6e6 0%, #ffbe88 100%);
+  box-shadow: 0 10px 26px rgba(255, 130, 170, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.btn-primary:active { transform: scale(0.97); }
+
+.btn-glass {
+  width: 100%;
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 13px 16px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.btn-glass:active { transform: scale(0.97); }
+.hidden { display: none !important; }
+
+/* ===================================================================== */
+/* CUSTOMIZATION MODAL                                                   */
+/* ===================================================================== */
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 90;
+  background: rgba(5, 6, 14, 0.76);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  align-items: flex-end;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.26s ease, visibility 0.26s;
+}
+
+.modal-backdrop.open { opacity: 1; visibility: visible; }
+
+.modal-sheet {
+  width: 100%;
+  max-height: 85%;
+  background: #121528;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 26px 26px 0 0;
+  display: flex;
+  flex-direction: column;
+  transform: translateY(100%);
+  transition: transform 0.34s var(--ease-out);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.modal-backdrop.open .modal-sheet { transform: translateY(0); }
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modal-head h3 { font-family: var(--font-display); font-size: 16px; font-weight: 700; }
+
+.modal-body {
+  padding: 14px 18px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.field { display: flex; flex-direction: column; gap: 5px; }
+.field label { font-size: 11px; font-weight: 600; color: var(--text-muted); }
+.field input, .field textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 13px;
+  padding: 9px 11px;
+  outline: none;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.field textarea { min-height: 52px; resize: vertical; line-height: 1.4; }
+
+.modal-foot {
+  display: flex;
+  gap: 8px;
+  padding: 12px 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(10, 12, 24, 0.75);
+}

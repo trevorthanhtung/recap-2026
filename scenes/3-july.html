@@ -1,0 +1,91 @@
+      <section class="screen romantic-pad july-mode" id="screen3">
+        <!-- Header & Status Bar cho Phase 3A (iOS Light Mode) -->
+        <div class="july-chrome" id="julyChrome">
+          <div class="fb-ios-bar">
+            <span class="fb-ios-time">20:15</span>
+            <div class="dynamic-island" aria-hidden="true"></div>
+            <div class="fb-ios-right">
+              <svg width="16" height="11" viewBox="0 0 17 12" fill="#050505">
+                <rect x="0" y="7.5" width="3" height="4.5" rx="1"/>
+                <rect x="4.5" y="5.5" width="3" height="6.5" rx="1"/>
+                <rect x="9" y="3" width="3" height="9" rx="1"/>
+                <rect x="13.5" y="0.5" width="3" height="11.5" rx="1"/>
+              </svg>
+              <svg width="15" height="11" viewBox="0 0 24 18" fill="none" stroke="#050505" stroke-width="2.4" stroke-linecap="round">
+                <path d="M2 6a16 16 0 0 1 20 0"/><path d="M6 10.5a10 10 0 0 1 12 0"/><circle cx="12" cy="15" r="1.6" fill="#050505"/>
+              </svg>
+              <svg width="25" height="12" viewBox="0 0 27 13">
+                <rect x="0.8" y="1" width="22" height="11" rx="3.2" fill="none" stroke="rgba(5,5,5,0.45)" stroke-width="1.2"/>
+                <rect x="2.6" y="2.8" width="16.4" height="7.4" rx="1.6" fill="#050505"/>
+                <path d="M24.2 4.4 C25.3 4.8, 25.3 8.2, 24.2 8.6 Z" fill="rgba(5,5,5,0.45)"/>
+              </svg>
+            </div>
+          </div>
+          <div class="july-header">
+            <button class="dating-back-btn" id="btnJulyBack" aria-label="Quay lại">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="july-header-title" id="julyHeaderTitle">Tháng 7</div>
+            <span class="july-header-spacer" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <!-- Header tối cho 3B..3D -->
+        <div class="p3-dark-head hidden" id="p3DarkHead">
+          <div class="phase-tag">Phase 03 - Chuyện tỏ tình</div>
+          <h2 class="phase-title" id="p3Heading">Lần 2: Hẹn đi ăn Pizza</h2>
+        </div>
+
+        <!-- 3A: Giai đoạn 10/07 - 25/07 & Tỏ tình lần 1 thất bại -->
+        <div class="july-scroll" id="p3SubA">
+          <!-- Nhịp 1: Ba mẹ đi vắng, qua nhà chơi -->
+          <article class="july-card">
+            <div class="july-card-meta">10/07 - 25/07/2026</div>
+            <h3 class="july-card-title">Những ngày qua nhà chơi</h3>
+            <p class="july-card-text">
+              Khoảng thời gian này ba mẹ anh đi vắng, em có qua nhà chơi, ăn uống, ngủ nghỉ cùng nhau. Nhờ mấy ngày ở cạnh nhau này mà anh cảm thấy hiểu em hơn nhiều lắm.
+            </p>
+            <button class="july-soft-btn" id="btnJulyStep2">Mà có chuyện bất ngờ xảy ra...</button>
+          </article>
+
+          <!-- Nhịp 2: Bị cô và con cô phát hiện -->
+          <article class="july-card hidden" id="julyCard2">
+            <div class="july-card-meta accent">Lần đầu dẫn về nhà</div>
+            <h3 class="july-card-title">Bị cô và con cô phát hiện</h3>
+            <p class="july-card-text">
+              Ngay lần đầu dẫn em về nhà thì vô tình bị cô và con cô phát hiện luôn. Lúc đó anh khá là ngại, tại hai đứa còn chưa chính thức xác định quen mà để chuyện này xảy ra khá là bất ngờ =))
+            </p>
+            <button class="july-soft-btn" id="btnJulyStep3">Nhưng mà sau đó...</button>
+          </article>
+
+          <!-- Nhịp 3: Chắc chắn hơn & tỏ tình lần 1 chưa chỉnh chu -->
+          <article class="july-card hidden" id="failCard">
+            <div class="july-card-meta">Trước 25/07 tầm 10 ngày</div>
+            <h3 class="july-card-title">Lần tỏ tình đầu tiên</h3>
+            <p class="july-card-text" id="failCardDesc">
+              Chính khoảng thời gian này lại khiến anh chắc chắn với quyết định của mình hơn. Trước lúc tỏ tình hai đứa còn cãi lộn về một số chuyện có liên quan tới người yêu cũ luôn, vậy mà tầm trước 25/07 khoảng 10 ngày anh vẫn quyết định lấy hết can đảm tỏ tình với em =))
+            </p>
+            <div class="july-fail-box hidden" id="failResultBox">
+              <div class="july-fail-label">Kết quả - Thất bại</div>
+              <p class="july-fail-text">
+                Vì hôm đó tỏ tình hơi vội, chưa được chỉn chu nên lần đầu tiên đã thất bại. Nhưng anh vẫn nhớ rõ để lần sau chuẩn bị đàng hoàng hơn.
+              </p>
+            </div>
+            <button class="july-primary-btn" id="btnSeeFail">Xem chuyện gì xảy ra</button>
+            <button class="july-primary-btn hidden" id="btnToPizza">Tiếp tục</button>
+          </article>
+        </div>
+        <div class="fb-home-indicator july-home-ind" id="julyHomeInd" aria-hidden="true"></div>
+
+        <!-- 3B: PHIM 2D TƯƠNG TÁC · TỐI THỨ BẢY 25/07 (STYLE TẠP HÓA KỲ CỤC) -->
+        <div class="film-stage hidden" id="p3SubB">
+          <div data-include="scenes/3b-pickup.html"></div>
+          <div data-include="scenes/3b-pizza.html"></div>
+        </div>
+
+        <!-- 3C: Phim 2D - Đầm Sen trời tối nổi giông mưa to -->
+        <div data-include="scenes/3c-damsen.html"></div>
+
+        <!-- 3D: Phim 2D - Đậu trước nhà Thảo, tỏ tình ngại ngùng (POV Thảo) -->
+        <div data-include="scenes/3d-confess.html"></div>
+      </section>

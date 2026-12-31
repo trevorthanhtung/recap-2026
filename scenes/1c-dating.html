@@ -1,0 +1,133 @@
+      <section class="screen dating-app" id="screen1C">
+        <div class="fb-ios-bar">
+          <span class="fb-ios-time">14:18</span>
+          <div class="dynamic-island" aria-hidden="true"></div>
+          <div class="fb-ios-right">
+            <svg width="16" height="11" viewBox="0 0 17 12" fill="#050505">
+              <rect x="0" y="7.5" width="3" height="4.5" rx="1"/>
+              <rect x="4.5" y="5.5" width="3" height="6.5" rx="1"/>
+              <rect x="9" y="3" width="3" height="9" rx="1"/>
+              <rect x="13.5" y="0.5" width="3" height="11.5" rx="1"/>
+            </svg>
+            <svg width="15" height="11" viewBox="0 0 24 18" fill="none" stroke="#050505" stroke-width="2.4" stroke-linecap="round">
+              <path d="M2 6a16 16 0 0 1 20 0"/><path d="M6 10.5a10 10 0 0 1 12 0"/><circle cx="12" cy="15" r="1.6" fill="#050505"/>
+            </svg>
+            <svg width="25" height="12" viewBox="0 0 27 13">
+              <rect x="0.8" y="1" width="22" height="11" rx="3.2" fill="none" stroke="rgba(5,5,5,0.45)" stroke-width="1.2"/>
+              <rect x="2.6" y="2.8" width="16.4" height="7.4" rx="1.6" fill="#050505"/>
+              <path d="M24.2 4.4 C25.3 4.8, 25.3 8.2, 24.2 8.6 Z" fill="rgba(5,5,5,0.45)"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="dating-head">
+          <div class="dating-head-left">
+            <button class="dating-back-btn" id="btnDatingBack" aria-label="Quay lại Facebook">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <span class="dating-title">Hẹn hò</span>
+          </div>
+          <div class="fb-top-icons">
+            <div class="fb-circle-ico" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="fb-circle-ico" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Facebook Hẹn hò top pills -->
+        <div class="dating-pills" aria-hidden="true">
+          <span class="dating-pill">Hồ sơ</span>
+          <span class="dating-pill">Thích bạn</span>
+          <span class="dating-pill">Tương hợp</span>
+          <span class="dating-for-hidden" id="datingForHer">Thảo</span>
+        </div>
+
+        <div class="card-deck">
+          <div class="swipe-card" id="swipeCard">
+            <div class="avatar-box" id="tungAvatarBox">
+              <svg id="tungDefaultSvg" width="160" height="160" viewBox="0 0 160 160" style="display:none;">
+                <circle cx="80" cy="80" r="64" fill="rgba(168,85,247,0.16)"/>
+                <circle cx="80" cy="68" r="24" fill="#d1d5db"/>
+                <path d="M36 140 C42 108, 118 108, 124 140 Z" fill="#9ca3af"/>
+              </svg>
+              <img src="./assets/tung-avatar.jpg" alt="Thanh Tùng" loading="lazy" decoding="async" />
+            </div>
+
+            <div class="profile-overlay">
+              <div class="profile-name">
+                <span id="cardHisNameAge">Thanh Tùng, 21</span>
+              </div>
+              <div class="profile-loc">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Sống tại TP. Hồ Chí Minh</span>
+              </div>
+              <div class="tag-row">
+                <span class="chip">Đá banh</span>
+                <span class="chip">Đi dạo</span>
+                <span class="chip">Ăn uống</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swipe-actions" id="swipeActions">
+          <button class="circle-act nope" id="btnSwipeLeft" aria-label="Bỏ qua">
+            <svg width="26" height="26" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+          <button class="circle-act like" id="btnSwipeRight" aria-label="Thích">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            <span class="like-label">Thích</span>
+          </button>
+        </div>
+        <div class="fb-home-indicator" aria-hidden="true" style="margin-bottom:8px;"></div>
+
+        <!-- Match Overlay (Facebook Hẹn hò iOS) -->
+        <div class="match-overlay hidden" id="matchOverlay">
+          <div class="fb-ios-bar" style="width:100%; background:transparent;">
+            <span class="fb-ios-time">14:24</span>
+            <div class="dynamic-island" aria-hidden="true"></div>
+            <div class="fb-ios-right">
+              <svg width="16" height="11" viewBox="0 0 17 12" fill="#050505">
+                <rect x="0" y="7.5" width="3" height="4.5" rx="1"/>
+                <rect x="4.5" y="5.5" width="3" height="6.5" rx="1"/>
+                <rect x="9" y="3" width="3" height="9" rx="1"/>
+                <rect x="13.5" y="0.5" width="3" height="11.5" rx="1"/>
+              </svg>
+              <svg width="15" height="11" viewBox="0 0 24 18" fill="none" stroke="#050505" stroke-width="2.4" stroke-linecap="round">
+                <path d="M2 6a16 16 0 0 1 20 0"/><path d="M6 10.5a10 10 0 0 1 12 0"/><circle cx="12" cy="15" r="1.6" fill="#050505"/>
+              </svg>
+              <svg width="25" height="12" viewBox="0 0 27 13">
+                <rect x="0.8" y="1" width="22" height="11" rx="3.2" fill="none" stroke="rgba(5,5,5,0.45)" stroke-width="1.2"/>
+                <rect x="2.6" y="2.8" width="16.4" height="7.4" rx="1.6" fill="#050505"/>
+                <path d="M24.2 4.4 C25.3 4.8, 25.3 8.2, 24.2 8.6 Z" fill="rgba(5,5,5,0.45)"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="match-body">
+            <div class="match-avas">
+              <div class="match-ava left" id="matchHerInit">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#e4e6eb"/><circle cx="24" cy="18.5" r="7.8" fill="#7c8087"/><path d="M9 42.5c2.6-7.6 8.4-11.6 15-11.6s12.4 4 15 11.6A23.9 23.9 0 0 1 24 48a23.9 23.9 0 0 1-15-5.5z" fill="#7c8087"/></svg>
+              </div>
+              <div class="match-ava right" id="matchHisInit">
+                <img id="matchHisImg" src="./assets/tung-avatar.jpg" alt="Thanh Tùng" loading="lazy" decoding="async" />
+              </div>
+              <span class="match-heart-pin" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="#fff"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </span>
+            </div>
+            <div class="match-title">Đã tương hợp!</div>
+            <p class="match-desc">
+              Bạn và <span id="matchHisName">Thanh Tùng</span> đã thích nhau trên Facebook Hẹn hò.
+            </p>
+          </div>
+
+          <div class="match-footer">
+            <button class="match-cta" id="btnGoChat">Gửi tin nhắn</button>
+            <div class="fb-home-indicator" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>

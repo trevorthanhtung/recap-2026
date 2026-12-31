@@ -1,0 +1,87 @@
+      <section class="screen f6-screen" id="screen6">
+        <!-- Nhịp 1: Hiện tại - tối giản nền trắng giống màn "Một thời gian sau..." -->
+        <div class="f6-center-stage f6-tap-stage" id="f6StepPresent" role="button" tabindex="0">
+          <div class="f6-center-inner">
+            <div class="f6-kicker">Hiện tại - 2026</div>
+            <h2 class="f6-present-title">Vẫn đang viết tiếp...</h2>
+            <p class="f6-present-desc">
+              Vẫn còn rất nhiều chặng đường phía trước chờ hai đứa cùng nhau điền tiếp.
+            </p>
+          </div>
+          <div class="f6-bottom-hint" id="btnF6ToLetter">Chạm để tiếp tục</div>
+        </div>
+
+        <!-- Nhịp 2: Màn hiện chữ tối giản nền trắng tinh -->
+        <div class="f6-center-stage hidden" id="f6StepLetter">
+          <div class="f6-letter-stack">
+            <p class="f6-line" id="f6Line1">
+              Dù có trải qua một chút sóng gió về việc bất đồng quan điểm...
+            </p>
+            <p class="f6-line" id="f6Line2">
+              ...nhưng mà anh cảm ơn em rất nhiều, vì vẫn luôn ở bên anh.
+            </p>
+            <h2 class="f6-love-line" id="f6Line3">Anh iu em...</h2>
+          </div>
+          <button class="f6-btn-fireworks" id="btnF6StartFireworks">
+            <span>Cùng anh xem pháo hoa nha</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Nhịp 3: Bầu trời pháo hoa Bitexco Dot-Matrix toàn cảnh kéo ngang -->
+        <div class="f6-fireworks-stage hidden" id="f6StepFireworks">
+          <div class="bitexco-stage" id="bitexcoStage">
+            <canvas id="bitexcoMain"></canvas>
+            <canvas id="bitexcoBloom"></canvas>
+            <div class="bitexco-dot-mask" aria-hidden="true"></div>
+          </div>
+
+          <div class="f6-fireworks-footer" id="finaleCard">
+            <div class="f6-fw-eyebrow">Recap 2026</div>
+            <div class="f6-fw-title">Thanh Tùng &amp; Nguyên Thảo</div>
+            <p class="f6-fw-hint">Kéo ngang ngắm thành phố - chạm bầu trời bắn pháo hoa</p>
+            <div class="f6-fw-actions">
+              <button class="f6-fw-btn secondary" id="btnReplay" type="button">Xem lại từ đầu</button>
+              <button class="f6-fw-btn primary" id="btnOpenWish" type="button">Nguyện vọng</button>
+            </div>
+          </div>
+
+          <!-- Tờ thiệp Nguyện vọng năm mới -->
+          <div class="f6-wish-backdrop hidden" id="wishSheet" role="dialog" aria-modal="true" aria-labelledby="wishHeading">
+            <article class="f6-wish-card">
+              <div class="f6-wish-head">
+                <span class="f6-wish-kicker">Gửi em - Năm mới 2027</span>
+                <button class="f6-wish-close" id="btnCloseWish" type="button" aria-label="Đóng">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+              </div>
+
+              <h3 class="f6-wish-title" id="wishHeading">Mấy điều nhỏ anh muốn làm cùng em</h3>
+              <p class="f6-wish-intro">
+                Mình cũng đã trải qua với nhau đủ chuyện rồi - vui có, buồn có, cãi lộn giận dỗi cũng có luôn. Sang năm mới, đây là vài điều nhỏ nhỏ anh muốn hai đứa cùng thực hiện được =))
+              </p>
+
+              <ol class="f6-wish-list">
+                <li>
+                  <span class="f6-wish-num">01</span>
+                  <p>Mong là năm tới tụi mình vẫn sẽ luôn ở bên nhau như vậy nha.</p>
+                </li>
+                <li>
+                  <span class="f6-wish-num">02</span>
+                  <p>Mong năm sau có thêm nhiều ảnh chung cùng nhau nữa nha.</p>
+                </li>
+                <li>
+                  <span class="f6-wish-num">03</span>
+                  <p>Và cũng có thể là dẫn em về ra mắt gia đình anh nữa, nếu em không ngại =))</p>
+                </li>
+              </ol>
+
+              <div class="f6-wish-foot">
+                <span class="f6-wish-sign">Thanh Tùng</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>

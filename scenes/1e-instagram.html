@@ -1,0 +1,221 @@
+      <section class="screen ig-screen" id="screen1E">
+        <div class="fb-ios-bar">
+          <span class="fb-ios-time" id="igStatusTime">15:56</span>
+          <div class="dynamic-island" aria-hidden="true"></div>
+          <div class="fb-ios-right">
+            <svg width="16" height="11" viewBox="0 0 17 12" fill="#050505">
+              <rect x="0" y="7.5" width="3" height="4.5" rx="1"/>
+              <rect x="4.5" y="5.5" width="3" height="6.5" rx="1"/>
+              <rect x="9" y="3" width="3" height="9" rx="1"/>
+              <rect x="13.5" y="0.5" width="3" height="11.5" rx="1"/>
+            </svg>
+            <svg width="15" height="11" viewBox="0 0 24 18" fill="none" stroke="#050505" stroke-width="2.4" stroke-linecap="round">
+              <path d="M2 6a16 16 0 0 1 20 0"/><path d="M6 10.5a10 10 0 0 1 12 0"/><circle cx="12" cy="15" r="1.6" fill="#050505"/>
+            </svg>
+            <svg width="25" height="12" viewBox="0 0 27 13">
+              <rect x="0.8" y="1" width="22" height="11" rx="3.2" fill="none" stroke="rgba(5,5,5,0.45)" stroke-width="1.2"/>
+              <rect x="2.6" y="2.8" width="16.4" height="7.4" rx="1.6" fill="#050505"/>
+              <path d="M24.2 4.4 C25.3 4.8, 25.3 8.2, 24.2 8.6 Z" fill="rgba(5,5,5,0.45)"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- IG View 1: Trang cá nhân Tùng (_.thanhtungg._) -->
+        <div class="ig-view active-view" id="igViewProfile">
+          <div class="ig-header">
+            <button class="dating-back-btn" id="btnIgBack" aria-label="Quay lại">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="ig-username">_.thanhtungg._</div>
+            <div class="ig-head-right" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="#050505"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>
+            </div>
+          </div>
+
+          <div class="ig-body">
+            <div class="ig-profile-top">
+              <div class="ig-ava-ring">
+                <div class="ig-ava-inner">
+                  <img id="igTungAvaImg" src="./assets/tung-avatar.jpg" alt="thanhtungg." loading="lazy" decoding="async" />
+                </div>
+              </div>
+              <div class="ig-stats">
+                <div class="ig-stat"><strong>0</strong><span>bài viết</span></div>
+                <div class="ig-stat"><strong id="igFollowersCount">28</strong><span>người theo dõi</span></div>
+                <div class="ig-stat"><strong>40</strong><span>đang theo dõi</span></div>
+              </div>
+            </div>
+
+            <div class="ig-bio-block">
+              <div class="ig-display-name">thanhtungg.</div>
+            </div>
+
+            <div class="ig-action-row">
+              <button class="ig-btn-primary" id="btnIgFollow">Theo dõi lại</button>
+              <button class="ig-btn-secondary" id="btnIgMsgProfile" type="button" disabled>Nhắn tin</button>
+            </div>
+
+            <div class="ig-tab-strip" aria-hidden="true">
+              <div class="ig-tab-item active">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="1"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+              </div>
+              <div class="ig-tab-item">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M7 20c1.2-3 3.2-4.5 5-4.5s3.8 1.5 5 4.5"/></svg>
+              </div>
+            </div>
+
+            <div class="ig-empty-posts" aria-hidden="true">
+              <div class="ig-empty-cam">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              </div>
+              <div class="ig-empty-posts-title">Chưa có bài viết nào</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- IG View 2: Hộp thư tin nhắn (Tùng ở đầu + các dòng dưới skeleton loading) -->
+        <div class="ig-view" id="igViewInbox">
+          <div class="ig-header">
+            <button class="dating-back-btn" id="btnIgInboxBack" aria-label="Quay lại trang cá nhân">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="ig-username">ntha_or</div>
+            <div class="ig-head-right" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+            </div>
+          </div>
+
+          <div class="ig-inbox-body">
+            <div class="ig-search-pill" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8e8e8e" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <span>Tìm kiếm</span>
+            </div>
+
+            <div class="ig-inbox-sec-head">
+              <span>Tin nhắn</span>
+              <span class="ig-req-link">Tin nhắn đang chờ</span>
+            </div>
+
+            <!-- Thread #1: Tùng (chưa đọc) -->
+            <button class="ig-thread-row unread" id="btnIgOpenChat">
+              <div class="ig-thread-ava">
+                <img id="igInboxTungImg" src="./assets/tung-avatar.jpg" alt="thanhtungg." loading="lazy" decoding="async" />
+                <span class="chat-online-dot" aria-hidden="true"></span>
+              </div>
+              <div class="ig-thread-info">
+                <div class="ig-thread-name">thanhtungg.</div>
+                <div class="ig-thread-preview">hé lu · Vừa xong</div>
+              </div>
+              <span class="ig-unread-dot" aria-hidden="true"></span>
+            </button>
+
+            <!-- Skeleton loading cho các đoạn chat bên dưới -->
+            <div class="ig-thread-skel" aria-hidden="true">
+              <div class="skel ig-skel-ava"></div>
+              <div class="ig-skel-lines">
+                <div class="skel skel-line" style="width:42%;"></div>
+                <div class="skel skel-line" style="width:66%; height:9px;"></div>
+              </div>
+            </div>
+            <div class="ig-thread-skel" aria-hidden="true">
+              <div class="skel ig-skel-ava"></div>
+              <div class="ig-skel-lines">
+                <div class="skel skel-line" style="width:36%;"></div>
+                <div class="skel skel-line" style="width:54%; height:9px;"></div>
+              </div>
+            </div>
+            <div class="ig-thread-skel" aria-hidden="true">
+              <div class="skel ig-skel-ava"></div>
+              <div class="ig-skel-lines">
+                <div class="skel skel-line" style="width:48%;"></div>
+                <div class="skel skel-line" style="width:60%; height:9px;"></div>
+              </div>
+            </div>
+            <div class="ig-thread-skel" aria-hidden="true">
+              <div class="skel ig-skel-ava"></div>
+              <div class="ig-skel-lines">
+                <div class="skel skel-line" style="width:34%;"></div>
+                <div class="skel skel-line" style="width:50%; height:9px;"></div>
+              </div>
+            </div>
+            <div class="ig-thread-skel" aria-hidden="true">
+              <div class="skel ig-skel-ava"></div>
+              <div class="ig-skel-lines">
+                <div class="skel skel-line" style="width:40%;"></div>
+                <div class="skel skel-line" style="width:58%; height:9px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- IG View 3: Instagram Direct Chat (nền mặc định, POV Thảo) -->
+        <div class="ig-view" id="igViewChat">
+          <div class="ig-chat-header">
+            <button class="dating-back-btn" id="btnIgChatBack" aria-label="Quay lại hộp thư">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="ig-chat-ava">
+              <img id="igChatTungImg" src="./assets/tung-avatar.jpg" alt="thanhtungg." loading="lazy" decoding="async" />
+            </div>
+            <div class="ig-chat-info">
+              <div class="ig-chat-name">thanhtungg.</div>
+              <div class="ig-chat-handle">_.thanhtungg._</div>
+            </div>
+            <div class="ig-chat-icons" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            </div>
+          </div>
+
+          <div class="ig-chat-log" id="igChatLog"></div>
+
+          <div class="ig-chat-bottom">
+            <button class="ig-next-btn hidden" id="btnToPhase2">Đi coi phim thôi</button>
+            <button class="ig-next-btn hidden" id="btnToJuly25">Tối Thứ Bảy - 25/07/2026</button>
+            <div class="chat-composer" id="igComposer">
+              <div class="chat-composer-pill" id="igDraftBox">
+                <span class="chat-draft-text" id="igDraftText">Nhắn tin...</span><span class="chat-caret ig-caret hidden" id="igCaret"></span>
+              </div>
+              <button class="chat-send-btn ig-send-btn" id="btnIgSend" aria-label="Gửi tin nhắn" disabled>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+              </button>
+            </div>
+            <div class="fb-home-indicator" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <!-- Màn chuyển cảnh: Một thời gian sau... (iOS Light minimal) -->
+        <div class="ig-interlude hidden" id="igInterlude" role="button" tabindex="0">
+          <div class="ig-interlude-date">07/02/2026 - 06/2026</div>
+          <div class="ig-interlude-title">Một thời gian sau...</div>
+          <div class="ig-interlude-hint" id="btnIgContinue">Chạm để tiếp tục</div>
+        </div>
+
+        <!-- Instagram iOS Bottom Bar (POV Thảo, avatar Thảo hồi đó ở góc phải) -->
+        <nav class="ig-bottom-bar" id="igBottomBar" aria-label="Điều hướng Instagram">
+          <div class="ig-bottom-icons">
+            <button class="ig-nav-btn" aria-label="Trang chủ">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/></svg>
+            </button>
+            <button class="ig-nav-btn" aria-label="Reels">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><polygon points="10 8.5 16 12 10 15.5 10 8.5" fill="#050505" stroke="none"/></svg>
+            </button>
+            <button class="ig-nav-btn" id="btnIgOpenInbox" aria-label="Tin nhắn">
+              <span class="ig-dm-wrap">
+                <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                <span class="ig-dm-badge hidden" id="igDmBadge">1</span>
+              </span>
+            </button>
+            <button class="ig-nav-btn" aria-label="Tìm kiếm">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#050505" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </button>
+            <button class="ig-nav-btn" aria-label="Trang cá nhân">
+              <div class="ig-mini-ava">
+                <img src="./assets/thao-avatar.jpg" alt="Thảo" loading="lazy" decoding="async" />
+              </div>
+            </button>
+          </div>
+          <div class="fb-home-indicator" aria-hidden="true"></div>
+        </nav>
+      </section>
